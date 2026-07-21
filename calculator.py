@@ -30,8 +30,9 @@ while True:
     print("❤️  select 4 for DIVISION")
     print("❤️  select 5 for exit")
     print("❤️  Select 6 for HISTORY")
+    print("❤️  Select 7 for CLEAR HISTORY")
     choice = input("💛  choose 1 to 6:")
-    while choice not in ["1", "2", "3", "4", "5", "6"]:
+    while choice not in ["1", "2", "3", "4", "5", "6", "7"]:
         print("❌INVALID CHOICE enter again!!!")
         choice = input("💛  choose 1 to 6:")
     if choice == "5":     
@@ -47,6 +48,11 @@ while True:
                 for item in history:
                         print(item)
                 print("-" * 30)
+        continue
+    
+    if choice == "7":
+        history.clear()
+        print("🗑️ History cleared successfully!")
         continue
         
 
