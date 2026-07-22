@@ -56,8 +56,12 @@ while True:
         continue
         
 
-    num1 = float(input("Enter the First number:"))
-    num2 = float(input("Enter the Second number:"))
+    try:
+        num1 = float(input("Enter the First number: "))
+        num2 = float(input("Enter the Second number: "))
+    except ValueError:
+        print("❌ Invalid input! Please enter numbers only.")
+        continue
 
     
     if choice == "1":
