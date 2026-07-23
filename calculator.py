@@ -1,20 +1,17 @@
 def addition(num1, num2):
-        print(f"The sum of {num1} and {num2} is  🔥 {num1+num2} 🔥")
+        return num1+num2
         
-
 def subtraction(num1, num2):
-        print(f"The difference of {num1} and {num2} is 🔥 {num1-num2} 🔥")
-        
+        return num1-num2       
 
 def multiplication(num1, num2):
-        print(f"The product of {num1} and {num2} is 🔥 {num1 * num2} 🔥")
+        return num1*num2
         
-
 def division(num1, num2):
         if num2 == 0:
-                print("❌ CANNOT DIVIDE BY ZERO")
-        else:
-              print(f"The quotient of {num1} and {num2} is 🔥 {num1/num2} 🔥")
+                return None
+        return num1/num2
+              
 
 
 print("=" * 30)
@@ -65,22 +62,28 @@ while True:
 
     
     if choice == "1":
-          addition(num1, num2)
-          history.append(f"{num1} + {num2} = {num1 + num2}")
+          result = addition(num1, num2)
+          print(f"The sum of {num1} and {num2} is  🔥 {result} 🔥")
+          history.append(f"{num1} + {num2} = {result}")
               
     elif choice == "2":
-          subtraction(num1, num2)
-          history.append(f"{num1} - {num2} = {num1 - num2}")  
+          result = subtraction(num1, num2)
+          print(f"The difference of {num1} and {num2} is 🔥 {result} 🔥")
+          history.append(f"{num1} - {num2} = {result}")  
             
     elif choice == "3":
-          multiplication(num1, num2)
-          history.append(f"{num1} * {num2} = {num1 * num2}")
+          result = multiplication(num1, num2)
+          print(f"The product of {num1} and {num2} is 🔥 {result} 🔥")
+          history.append(f"{num1} * {num2} = {result}")
 
        
     elif choice == "4":
-          division(num1, num2)
-          if num2 != 0:
-                history.append(f"{num1} / {num2} = {num1 / num2}")
+          result = division(num1, num2)
+          if result is None:
+                print("❌cannot divide by zero")
+          else:
+                print(f"The quotient of {num1} and {num2} is 🔥 {result} 🔥")
+                history.append(f"{num1} / {num2} = {result}")
     
     
 
