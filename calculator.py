@@ -11,6 +11,10 @@ def division(num1, num2):
         if num2 == 0:
                 return None
         return num1/num2
+
+def save_history(record):
+    with open("history.txt", "a") as file:
+        file.write(record + "\n")
               
 
 
@@ -49,7 +53,7 @@ while True:
     
     if choice == "7":
         history.clear()
-        print("🗑️ History cleared successfully!")
+        print("🗑️  History cleared successfully!")
         continue
         
 
@@ -64,17 +68,24 @@ while True:
     if choice == "1":
           result = addition(num1, num2)
           print(f"The sum of {num1} and {num2} is  🔥 {result} 🔥")
-          history.append(f"{num1} + {num2} = {result}")
+          record = f"{num1} + {num2} = {result}"
+          history.append(record)
+          save_history(record)
               
     elif choice == "2":
           result = subtraction(num1, num2)
           print(f"The difference of {num1} and {num2} is 🔥 {result} 🔥")
-          history.append(f"{num1} - {num2} = {result}")  
+          record = f"{num1} - {num2} = {result}"
+          history.append(record)
+          save_history(record) 
             
     elif choice == "3":
           result = multiplication(num1, num2)
           print(f"The product of {num1} and {num2} is 🔥 {result} 🔥")
-          history.append(f"{num1} * {num2} = {result}")
+          record = f"{num1} - {num2} = {result}"
+          history.append(record)
+          save_history(record)
+          
 
        
     elif choice == "4":
@@ -83,7 +94,9 @@ while True:
                 print("❌cannot divide by zero")
           else:
                 print(f"The quotient of {num1} and {num2} is 🔥 {result} 🔥")
-                history.append(f"{num1} / {num2} = {result}")
+                record = f"{num1} / {num2} = {result}"
+                history.append(record)
+                save_history(record)
     
     
 
